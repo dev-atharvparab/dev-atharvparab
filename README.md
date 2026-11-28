@@ -1,76 +1,137 @@
-# Hey, I'm Atharv Parab 👋
 
-### Full-Stack Developer | Software Builder | IT Student
 
-I build practical web applications, software tools, and digital solutions
-with a focus on functionality, clean UI, and solving real problems.
+# Atharv Parab
+
+### Full-Stack Developer · MERN Stack · Web & Mobile Applications
+
+I build practical software—from full-stack web applications and installable PWAs to Python tools and API-driven systems.
+
+My focus is on turning ideas into functional products, with an emphasis on **clean code, useful features, performance, and user experience**.
 
 🌐 **Portfolio:** [theatharv.in](https://theatharv.in)
 
 ---
 
-## 🚀 About Me
+## About Me
 
-- 💻 Full-stack developer focused on building functional applications
-- 🛠️ Working with React, Node.js, Express, MongoDB, Python and more
-- 📊 Interested in SaaS products, trading technology and automation
-- 🚀 Building and experimenting with real-world projects
+- 💻 Full-Stack Developer with a strong focus on the MERN stack
+- 🚀 Building complete applications from requirements to deployment
+- 📱 Developing responsive web applications and Progressive Web Apps
+- 🐍 Building Python tools and automation-oriented projects
+- 🔌 Working with REST APIs, backend logic, databases and integrations
+- 💼 Freelance developer and Developer Intern
 - 🎓 B.Sc. Information Technology
 
 ---
 
-## 🧩 Featured Projects
+## Featured Projects
 
-### 📚 StudyPilot AI
-An AI-powered study platform designed to support students with a
-functional application experience.
+### StudyPilot AI
+**Full-Stack · Progressive Web App · AI-Assisted**
 
-### 📈 Tracium
-A professional trading journal designed specifically for traders to
-track, analyze and improve their trading performance.
+A functional study-management application designed to help students plan, organize and manage their academic workflow with AI-assisted features.
 
-### ⚡ AlgoTrader
-A Python-based algorithmic trading and strategy backtesting project.
-
-### 🌐 Web Development
-Building custom websites and digital solutions for businesses.
+- Full-stack application development
+- Responsive and installable PWA experience
+- Frontend, backend logic and data handling
+- Designed for mobile and desktop usage
 
 ---
 
-## 🛠️ Tech Stack
+### Tracium
+**Full-Stack · PWA · Trading Journal**
 
-### Frontend
-React • JavaScript • HTML • CSS • Bootstrap • Tailwind CSS
+A trader-focused application designed to track, organize and review trading activity through a practical, structured workflow.
 
-### Backend
-Node.js • Express.js
-
-### Database
-MongoDB • Firebase
-
-### Programming
-Python • C++ • JavaScript
-
-### Tools
-Git • GitHub • VS Code • Vite
+- Built around real trader workflows
+- Installable and mobile-friendly experience
+- Trading activity organization and review
+- Focused interface for practical usability
 
 ---
 
-## 📌 What I'm Currently Working On
+### AlgoTrader
+**Python · Backtesting · Automation**
 
-- Building and improving real-world software projects
-- Developing web applications and SaaS-style products
-- Exploring automation, AI integration and software architecture
-- Improving my development workflow and technical skills
+A Python project focused on testing trading strategies against historical market data to evaluate their performance.
 
----
-
-## 🌐 Connect With Me
-
-- Portfolio: [theatharv.in](https://theatharv.in)
-- GitHub: [@dev-atharvparab](https://github.com/dev-atharvparab)
+- Historical market data analysis
+- Strategy backtesting
+- Performance evaluation
+- Exploration of automation and data-driven trading logic
 
 ---
 
-> Building projects, learning through implementation, and improving
-> one iteration at a time.
+## Tech Stack
+
+### Languages
+
+`Python` `JavaScript` `Java` `PHP` `HTML` `CSS` `SQL`
+
+### Full-Stack Development
+
+`MongoDB` `Express.js` `React` `Node.js`
+
+### Development
+
+`Frontend Development` `Backend Development` `Full-Stack Development` `REST APIs` `API Integration` `Database Management`
+
+### Web & Mobile
+
+`Progressive Web Apps` `Responsive Design` `Mobile Applications` `Flutter`
+
+### Tools & Platforms
+
+`Git` `GitHub` `VS Code` `Android Studio` `GitHub Copilot` `Figma` `Netlify`
+
+### Also Familiar With
+
+`SEO` `Analytics` `Deployment` `Hosting` `AI-Assisted Development`
+
+---
+
+## Experience
+
+### Developer Intern — Vyosim Techlab
+**November 2026 – Present**
+
+- Contributing to web application development within a professional engineering team
+- Building features and integrating APIs into production-style projects
+- Working with structured development, version control and review practices
+
+### Independent Freelancer & Full-Stack Developer
+**January 2026 – Present**
+
+- Designing and developing software products from requirements to deployment
+- Building Progressive Web Apps and Python tools
+- Integrating APIs and implementing custom functionality
+- Focusing on code quality, performance and user experience
+
+---
+
+## Current Focus
+
+- Building production-ready full-stack applications
+- Improving API integration and backend architecture
+- Developing practical software products
+- Growing through professional engineering workflows and team collaboration
+
+---
+
+## Education
+
+**Bachelor of Science in Information Technology (B.Sc. IT)**  
+Sant Rawool Maharaj Mahavidyalaya, Kudal  
+University of Mumbai · 2024–2027
+
+---
+
+## Connect
+
+🌐 Portfolio: [theatharv.in](https://theatharv.in)
+
+💻 GitHub: [@dev-atharvparab](https://github.com/dev-atharvparab)
+
+---
+
+> Building useful software, learning through implementation, and continuously improving.
